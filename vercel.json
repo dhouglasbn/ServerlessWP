@@ -18,7 +18,7 @@
   ],
   "functions": {
     "api/vercel.js": {
-      "includeFiles": "{wp/**,node_modules/serverlesswp/{wordpress-assets,php-files}/**}",
+      "includeFiles": "{wp/{*,wp-admin/**,wp-includes/**},wp/wp-content/{*,mu-plugins/**,themes/**},wp/wp-content/plugins/{*,!(elementor)/**,elementor/{*,!(assets)/**,assets/{*,!(js)/**,js/**/!(*.js)}}},node_modules/serverlesswp/{wordpress-assets,php-files}/**}",
       "maxDuration": 60
     }
   },
