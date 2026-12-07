@@ -26,5 +26,6 @@
     "env": {
       "NODEJS_AWS_HANDLER_NAME": "handler"
     }
-  }
+  },
+  "includeFiles": "{wp/{*,wp-admin/**,wp-includes/**},wp/wp-content/{*,mu-plugins/**,themes/**},wp/wp-content/plugins/{*,!(elementor)/**,elementor/{*,!(assets)/**,assets/{*,!(js)/**,js/**/!(*.js)}}},node_modules/serverlesswp/{wordpress-assets,php-files}/**}"
 }
