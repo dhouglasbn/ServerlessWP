@@ -24,7 +24,7 @@
   },
   "build": {
     "env": {
-      "NODEJS_AWS_HANDLER_NAME": "handler"
+      "NODEJS_HELPERS": "0"
     }
   }
 }
