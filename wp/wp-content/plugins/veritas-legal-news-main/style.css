@@ -1,0 +1,65 @@
+.vln-news {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.vln-news li {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--e-global-color-sand001, #e9e1d3);
+}
+
+.vln-news a {
+  color: var(--e-global-color-primary, #0e1b2c);
+  font-family: var(--e-global-typography-cardttl-font-family, Georgia), serif;
+  font-size: var(--e-global-typography-cardttl-font-size, 24px);
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.vln-news a:hover {
+  color: var(--e-global-color-accent, #7e6034);
+  text-decoration: underline;
+}
+
+.vln-news p {
+  margin: 8px 0 0;
+}
+
+.vln-news strong,
+.vln-updated {
+  color: var(--e-global-color-accent, #7e6034);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.vln-updated {
+  margin: 24px 0 0;
+}
+
+.vln-form {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  scroll-margin-top: 120px;
+}
+
+.vln-form label {
+  flex-basis: 100%;
+  font-weight: 600;
+}
+
+.vln-form input[type="email"] {
+  flex: 1 1 240px;
+  width: auto;
+}
+
+.vln-message {
+  margin: 12px 0 0;
+}
+
+.vln-note {
+  margin: 12px 0 0;
+  font-size: 14px;
+}
